@@ -45,9 +45,9 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.OpenFigi.HttpClients" Version="11.0.3" />
+        <PackageReference Include="Soenneker.OpenFigi.HttpClients" Version="11.0.4" />
         <PackageReference Include="Soenneker.OpenFigi.OpenApiClient" Version="11.0.2" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.933" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
     </ItemGroup>
     <ItemGroup><InternalsVisibleTo Include="Soenneker.OpenFigi.OpenApiClientUtil.Tests" /></ItemGroup>
 </Project>
